@@ -1,0 +1,6 @@
+.env
+.runtime
+.venv
+.git
+postman
+**/__pycache__
